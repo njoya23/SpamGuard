@@ -1,3 +1,3 @@
 #SpamGuard
-**Nom(Etudiant A) : KPOUMIE NJOYA ISMAILA R
-**Nom(Etudiant B): TALEGHANG TALEGHANG BAURELE 
+**Nom(Etudiant A) : KPOUMIE NJOYA ISMAILA R(IR)
+**Nom(Etudiant B): TALEGHANG TALEGHANG BAURELE(RC) 
