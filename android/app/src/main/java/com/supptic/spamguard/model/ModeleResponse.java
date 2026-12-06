@@ -42,4 +42,4 @@ public class ModeleResponse {
     public String getDate_entrainement() {
         return date_entrainement;
     }
-}}
+}
