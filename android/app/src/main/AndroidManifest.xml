@@ -11,6 +11,12 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.SpamGuard">
+
+        <activity
+            android:name=".ui.ModeleActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.MainActivity" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"
