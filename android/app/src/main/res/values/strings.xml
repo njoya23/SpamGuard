@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">SpamGuard</string>
+    <string name="texte_exemple_arnaque">Congratulations! You have won a prize. Click this link to claim your reward.</string>
+    <string name="texte_exemple_normal">Hello, I will arrive at 5 PM. See you soon.</string>
+    <string name="reessayer">Try again</string>
+    <string name="erreur_vide">Please enter a message to analyse.</string>
+    <string name="verdict_spam">Potential scam detected</string>
+    <string name="verdict_fiable">Message appears safe</string>
+    <string name="confiance_format">Model confidence: %1$d%%</string>
+    <string name="conseil_fiable">No obvious scam indicators were detected.</string>
+    <string name="presse_papiers_vide">Your clipboard is empty.</string>
+    <string name="conseil_spam">Do not click suspicious links or share personal information.</string>
 </resources>
