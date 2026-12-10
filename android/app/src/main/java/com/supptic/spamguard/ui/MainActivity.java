@@ -22,6 +22,7 @@ import com.google.android.material.card.MaterialCardView;
 import com.google.android.material.progressindicator.LinearProgressIndicator;
 import com.google.android.material.snackbar.Snackbar;
 import com.google.android.material.textfield.TextInputLayout;
+
 import com.supptic.spamguard.R;
 import com.supptic.spamguard.model.ReponseAnalyse;
 import com.supptic.spamguard.viewmodel.AnalyseViewModel;
@@ -52,6 +53,12 @@ public class MainActivity extends AppCompatActivity {
                 startActivity(new Intent(MainActivity.this, ModeleActivity.class));
                 return true;
             }
+
+            if (item.getItemId() == R.id.action_historique) {
+                startActivity(new Intent(MainActivity.this, HistoriqueActivity.class));
+                return true;
+            }
+
             return false;
         });
 
